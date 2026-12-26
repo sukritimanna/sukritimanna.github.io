@@ -9,8 +9,18 @@ nav_order: 2
 
 <style>
 /* Publications page — plain, dense presentation (Coley-style).
-   No numbered counter, no venue chip, no accent bars. The content
-   is the only thing on the page. */
+   No venue chip, no accent bars. Keeps a descending counter per section
+   (newest paper gets highest number, oldest = 1) — matches CV style.
+
+   IF YOU ADD A PAPER, bump the counter-reset value for its section
+   below to (total_entries + 1):
+     preprints  →  current total 15, counter-reset = 16
+     inpress    →  current total 2,  counter-reset = 3
+     journals   →  current total 54, counter-reset = 55
+     conferences→  current total 5,  counter-reset = 6
+     outreach   →  current total 1,  counter-reset = 2
+     patents    →  current total 1,  counter-reset = 2
+*/
 
 /* Narrower column than al-folio default — closer to a journal reference list. */
 .post .publications { max-width: 720px; }
@@ -25,18 +35,39 @@ nav_order: 2
   max-width: 100% !important;
 }
 
-/* No counter, no padding to leave room for a counter. */
+/* Reverse-chronological counter: decrements for each entry. */
+.publications--section { counter-reset: pubcounter; }
+.publications--preprints   { counter-reset: pubcounter 16; }
+.publications--inpress     { counter-reset: pubcounter 3;  }
+.publications--journals    { counter-reset: pubcounter 55; }
+.publications--conferences { counter-reset: pubcounter 6;  }
+.publications--outreach    { counter-reset: pubcounter 2;  }
+.publications--patents     { counter-reset: pubcounter 2;  }
+
 .publications--section ol.bibliography {
   list-style: none;
-  padding-left: 0;
+  padding-left: 2.75em;
 }
 .publications--section ol.bibliography > li {
+  counter-increment: pubcounter -1;
+  position: relative;
   margin-bottom: 1.25rem;
   padding-bottom: 1.25rem;
   border-bottom: 1px solid var(--global-divider-color);
 }
 .publications--section ol.bibliography > li:last-child {
   border-bottom: none;
+}
+.publications--section ol.bibliography > li::before {
+  content: counter(pubcounter) ".";
+  position: absolute;
+  left: -2.5em;
+  top: 0.15em;
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  min-width: 2em;
+  text-align: right;
 }
 
 /* Year subheaders rendered by jekyll-scholar — small grey label, not a feature. */
