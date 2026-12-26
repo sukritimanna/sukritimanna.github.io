@@ -12,7 +12,10 @@ profile:
     <p><a href="mailto:smanna@uic.edu">smanna@uic.edu</a></p>
     <p><a href="mailto:sukriti.manna@gmail.com">sukriti.manna@gmail.com</a></p>
 
-news: true
+announcements:
+  enabled: true
+  scrollable: true
+  limit: 5
 selected_papers: true
 social: true
 ---
