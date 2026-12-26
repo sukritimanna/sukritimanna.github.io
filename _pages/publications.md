@@ -24,14 +24,33 @@ nav_order: 2
 
 /* Use the page's full natural width; no artificial narrowing. */
 
-/* Hide the venue chip (abbr). The journal name already appears in italics
-   inline via jekyll-scholar's periodical rendering. */
-.publications ol.bibliography .abbr { display: none; }
+/* Hide the venue chip (<abbr> tag). The journal name already appears in
+   italics inline via jekyll-scholar's periodical rendering, so the chip is
+   redundant. The left column itself stays — cover-image previews on
+   cover-article entries render there. */
+.publications ol.bibliography .abbr > abbr { display: none; }
 
-/* Give the entry its horizontal room back after dropping the chip column. */
-.publications ol.bibliography > li > div[id] {
+/* On entries WITHOUT a cover-image preview, hide the (now-empty) left
+   column and give the citation the full width. Uses the :has() selector
+   on the <figure> element that al-folio inserts for a preview; falls back
+   to leaving the column in place in older browsers. */
+.publications ol.bibliography > li .col.abbr:not(:has(figure)):not(:has(img)) {
+  display: none;
+}
+.publications ol.bibliography > li:not(:has(.col.abbr figure)):not(:has(.col.abbr img)) > div[id] {
   flex: 0 0 100% !important;
   max-width: 100% !important;
+}
+
+/* Cover-image thumbnail on cover-article entries. Small, left-aligned. */
+.publications ol.bibliography .abbr .preview,
+.publications ol.bibliography .abbr img.preview,
+.publications ol.bibliography .abbr figure img {
+  max-width: 110px;
+  width: 100%;
+  height: auto;
+  margin-top: 0.25rem;
+  border-radius: 2px;
 }
 
 /* Reverse-chronological counter: decrements for each entry. */
