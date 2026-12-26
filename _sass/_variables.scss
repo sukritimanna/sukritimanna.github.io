@@ -20,6 +20,11 @@ $green-color-light: #ddffdd !default;
 $green-color-bright: #11d68b !default;
 $purple-color: #b509ac !default;
 $light-purple-color: color.adjust($purple-color, $lightness: 25%);
+
+// Site accent — deep navy for light mode, soft steel-blue for dark mode.
+// Replaces the loud magenta that al-folio ships with by default.
+$accent-color: #1a365d !default;
+$accent-color-dark: #5b8cc9 !default;
 $pink-color: #f92080 !default;
 $pink-color-light: #ffdddd !default;
 $yellow-color: #efcc00 !default;

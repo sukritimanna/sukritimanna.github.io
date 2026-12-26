@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: 52 peer-reviewed publications · 2100+ citations · h-index 24 · i10-index 30
+description: A complete record — see <a href="https://scholar.google.com/citations?user=Ag2wffgAAAAJ">Google Scholar</a> for current metrics.
 nav: true
 nav_order: 2
 ---
@@ -46,9 +46,10 @@ nav_order: 2
   content: counter(pubcounter) ".";
   position: absolute;
   left: -2.8em;
-  top: 0;
-  font-weight: 600;
-  color: var(--global-theme-color);
+  top: 0.1em;
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
   min-width: 2.2em;
   text-align: right;
 }
@@ -58,17 +59,19 @@ nav_order: 2
   margin-top: 1.5rem;
   padding-bottom: 0.3rem;
   border-bottom: 1px solid var(--global-divider-color);
-  color: var(--global-theme-color);
-  font-weight: 600;
-  font-size: 1.4rem;
+  color: var(--global-text-color-light);
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
 }
 
 .publications-section-title {
-  margin-top: 2.5rem;
-  margin-bottom: 0.8rem;
-  font-size: 1.7rem;
-  font-weight: 700;
-  border-bottom: 2px solid var(--global-theme-color);
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--global-text-color);
+  border-bottom: 1px solid var(--global-divider-color);
   padding-bottom: 0.4rem;
 }
 
@@ -83,9 +86,7 @@ nav_order: 2
 </style>
 
 <div class="publications-intro">
-A complete chronological list of my publications. <strong>My name is underlined</strong> in author lists.
-Selected papers are highlighted on the <a href="/">homepage</a>. For metrics and the latest record,
-see my <a href="https://scholar.google.com/citations?user=Ag2wffgAAAAJ">Google Scholar profile</a>.
+My name is underlined in author lists. Selected papers are highlighted on the <a href="/">homepage</a>.
 </div>
 
 <h2 class="publications-section-title">Preprints &amp; Under Review</h2>
