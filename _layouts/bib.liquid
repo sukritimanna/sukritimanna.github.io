@@ -47,8 +47,22 @@
 
   <!-- Entry bib key -->
   <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
-    <!-- Title -->
-    <div class="title">{{ entry.title }}</div>
+    <!-- Title (hyperlinked to DOI / arXiv / url when available) -->
+    {%- assign title_link = '' -%}
+    {%- if entry.doi -%}
+      {%- capture title_link -%}https://doi.org/{{ entry.doi }}{%- endcapture -%}
+    {%- elsif entry.arxiv -%}
+      {%- capture title_link -%}https://arxiv.org/abs/{{ entry.arxiv }}{%- endcapture -%}
+    {%- elsif entry.url -%}
+      {%- assign title_link = entry.url -%}
+    {%- endif -%}
+    <div class="title">
+      {%- if title_link != '' -%}
+        <a href="{{ title_link }}">{{ entry.title }}</a>
+      {%- else -%}
+        {{ entry.title }}
+      {%- endif -%}
+    </div>
     <!-- Author -->
     <div class="author">
       {% assign author_array_size = entry.author_array | size %}
