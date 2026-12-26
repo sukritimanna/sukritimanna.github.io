@@ -17,18 +17,19 @@ nav_order: 2
 
    IF YOU ADD A PAPER, UPDATE THE counter-reset VALUE BELOW
    for the relevant section (set it to total_entries + 1):
-     preprints  →  current total 7,  counter-reset = 8
-     journals   →  current total 50, counter-reset = 51
-     conferences→  current total 4,  counter-reset = 5
+     preprints  →  current total 15, counter-reset = 16
+     inpress    →  current total 2,  counter-reset = 3
+     journals   →  current total 54, counter-reset = 55
+     conferences→  current total 5,  counter-reset = 6
      outreach   →  current total 1,  counter-reset = 2
      patents    →  current total 1,  counter-reset = 2
    ============================================================ */
 
 .publications--section { counter-reset: pubcounter; }
-.publications--preprints   { counter-reset: pubcounter 7;  }
+.publications--preprints   { counter-reset: pubcounter 16; }
 .publications--inpress     { counter-reset: pubcounter 3;  }
-.publications--journals    { counter-reset: pubcounter 51; }
-.publications--conferences { counter-reset: pubcounter 5;  }
+.publications--journals    { counter-reset: pubcounter 55; }
+.publications--conferences { counter-reset: pubcounter 6;  }
 .publications--outreach    { counter-reset: pubcounter 2;  }
 .publications--patents     { counter-reset: pubcounter 2;  }
 
