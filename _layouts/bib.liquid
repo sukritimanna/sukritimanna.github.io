@@ -179,7 +179,20 @@
       {% include hook/bib.liquid %}
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
-    {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
+    {%- comment -%}
+      Journal citation detail: insert volume (issue), pages into the periodical
+      line, between the journal name and the year. Produces chemistry-style
+      citations like:
+         ACS Applied Materials & Interfaces, 18(49), 68879-68886 (2026).
+    {%- endcomment -%}
+    {% assign citedetail = '' %}
+    {% if entry.volume %}
+      {% capture citedetail %}{{ citedetail }}, {{ entry.volume }}{% if entry.number %}({{ entry.number }}){% endif %}{% endcapture %}
+    {% endif %}
+    {% if entry.pages %}
+      {% capture citedetail %}{{ citedetail }}, {{ entry.pages }}{% endcapture %}
+    {% endif %}
+    {% capture periodical %}{{ entrytype }}{{ citedetail }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
       {{ periodical | strip }}
     </div>
