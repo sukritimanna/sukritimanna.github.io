@@ -111,7 +111,7 @@ nav_order: 2
 </style>
 
 <div class="publications-intro">
-My name is underlined. Selected papers are highlighted on the <a href="/">homepage</a>. See <a href="https://scholar.google.com/citations?user=Ag2wffgAAAAJ">Google Scholar</a> for the most up-to-date record and metrics.
+My name is underlined. <sup>†</sup>&#8239;denotes shared first authorship; <sup>⊠</sup>&#8239;denotes corresponding author. Selected papers are highlighted on the <a href="/">homepage</a>. See <a href="https://scholar.google.com/citations?user=Ag2wffgAAAAJ">Google Scholar</a> for the most up-to-date record and metrics.
 </div>
 
 <h2 class="publications-section-title">Preprints &amp; Under Review</h2>
