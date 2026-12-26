@@ -22,8 +22,7 @@ nav_order: 2
      patents    →  current total 1,  counter-reset = 2
 */
 
-/* Narrower column than al-folio default — closer to a journal reference list. */
-.post .publications { max-width: 720px; }
+/* Use the page's full natural width; no artificial narrowing. */
 
 /* Hide the venue chip (abbr). The journal name already appears in italics
    inline via jekyll-scholar's periodical rendering. */
@@ -102,7 +101,6 @@ nav_order: 2
 .publications-section-title:first-of-type { margin-top: 1.5rem; }
 
 .publications-intro {
-  max-width: 720px;
   margin-bottom: 2.5rem;
   color: var(--global-text-color-light);
   font-size: 0.95rem;
