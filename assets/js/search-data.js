@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-publications",
           title: "publications",
-          description: "52 peer-reviewed publications · 2100+ citations · h-index 24 · i10-index 30",
+          description: "A complete record — see Google Scholar for current metrics.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
