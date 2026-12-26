@@ -87,7 +87,7 @@ nav_order: 2
 </style>
 
 <div class="publications-intro">
-My name is underlined in author lists. Selected papers are highlighted on the <a href="/">homepage</a>.
+My name is underlined in author lists. <sup>†</sup>&#8239;denotes shared first authorship; <sup>⊠</sup>&#8239;denotes corresponding author. Selected papers are highlighted on the <a href="/">homepage</a>.
 </div>
 
 <h2 class="publications-section-title">Preprints &amp; Under Review</h2>
