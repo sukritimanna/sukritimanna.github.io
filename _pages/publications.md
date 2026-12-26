@@ -63,11 +63,17 @@ nav_order: 2
   position: absolute;
   left: -2.5em;
   top: 0.15em;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 0.85rem;
-  color: var(--global-text-color-light);
+  color: #742a2a;  /* cardinal — warm accent, structural index */
   min-width: 2em;
   text-align: right;
+}
+
+/* Paper titles — navy, slightly heavier weight. First thing the eye lands on. */
+.publications ol.bibliography > li .title {
+  color: var(--global-theme-color);
+  font-weight: 600;
 }
 
 /* Year subheaders rendered by jekyll-scholar — small grey label, not a feature. */
