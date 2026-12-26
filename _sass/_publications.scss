@@ -46,14 +46,21 @@
       .abbr {
         margin-bottom: 0.5rem;
 
+        // Muted outlined venue badge — low-contrast chip instead of
+        // saturated filled rectangle, so the paper title carries the eye.
         abbr {
           display: inline-block;
-          background-color: var(--global-theme-color);
+          background-color: transparent;
+          border: 1px solid var(--global-theme-color);
           margin-bottom: 0.5rem;
-          color: var(--global-card-bg-color) !important;
+          padding: 0.05rem 0.4rem;
+          font-size: 0.72rem;
+          font-weight: 600;
+          letter-spacing: 0.01em;
+          color: var(--global-theme-color) !important;
 
           a {
-            color: white;
+            color: var(--global-theme-color);
 
             &:hover {
               text-decoration: none;
