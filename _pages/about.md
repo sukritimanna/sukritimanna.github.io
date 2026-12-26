@@ -19,29 +19,6 @@ social: true
 
 I build **autonomous AI workflows for materials discovery, design, and simulation** — integrating quantum mechanics, atomistic modeling, and continuum-scale simulation with reinforcement learning, graph neural networks, and multi-agent LLM systems.
 
-<p class="research-stats">
-  <strong>52 peer-reviewed publications</strong> · <strong>2,100+ citations</strong> · <strong>h-index 24</strong> · Featured in <em>Science</em>, <em>Nature Communications</em>, <em>Science Advances</em>, <em>Advanced Materials</em>, <em>ACS Nano</em>, and <em>Nano Letters</em>
-</p>
-
-<style>
-.research-stats {
-  font-size: 0.95rem;
-  color: var(--global-text-color-light);
-  padding: 0.9rem 1.1rem;
-  margin: 1.5rem 0;
-  border-left: 3px solid var(--global-theme-color);
-  background: var(--global-code-bg-color);
-  line-height: 1.6;
-}
-.research-stats strong {
-  color: var(--global-text-color);
-  font-weight: 600;
-}
-.research-stats em {
-  font-style: italic;
-}
-</style>
-
 My current research centers on **agentic AI for scientific instruments and simulation** — AI systems that autonomously specify, execute, verify, and analyze physics-based experiments and simulations. This work grows out of a longer arc of reinforcement-learning methods I have developed for atomistic potential construction ([BLAST](/projects/blast/)) and inverse materials design, and from data-driven infrastructure such as the [Quantum Cluster Database](/projects/quantum-cluster-database/) — the largest open repository of atomically precise nanoclusters, with **70,000+ DFT-computed structures across 55 elements**. The two current flagship projects are [AutoMOOSE](/projects/automoose/), a multi-agent framework for autonomous phase-field simulation, and [TEM-Scientist](/projects/tem-scientist/), a compile–rehearse–execute architecture for autonomous transmission electron microscopy — sibling demonstrations of the same architectural philosophy applied to a physics-based simulator and to a scientific instrument.
 
 I apply these workflows across problem domains where physics-informed AI can materially accelerate discovery: **materials for extreme environments** (radiation, thermal, chemical), **autonomous agents for advanced manufacturing**, **neuromorphic computing materials**, **thermal management for high-performance computing hardware**, and **next-generation energy and electronic materials**. Selected outcomes have appeared in *Science*, *Nature Communications*, *Science Advances*, *Advanced Materials*, *ACS Nano*, and *Nano Letters*.
