@@ -69,11 +69,68 @@ nav_order: 2
   text-align: right;
 }
 
-/* Paper titles — navy, slightly heavier weight. First thing the eye lands on. */
+/* Paper titles — navy, slightly heavier weight. First thing the eye lands on.
+   When the title is wrapped in a link (DOI / arXiv / url), the link inherits
+   the title's color. */
 .publications ol.bibliography > li .title {
   color: var(--global-theme-color);
   font-weight: 600;
 }
+.publications ol.bibliography > li .title a,
+.publications ol.bibliography > li .title a:hover {
+  color: inherit;
+  text-decoration: none;
+}
+.publications ol.bibliography > li .title a:hover {
+  text-decoration: underline;
+}
+
+/* Venue (journal name) in cardinal italic.  Chemistry-citation style. */
+.publications ol.bibliography > li .periodical em {
+  color: #742a2a;
+  font-style: italic;
+}
+
+/* Turn the DOI / arXiv / Bib / HTML / PDF buttons into plain text-style
+   bracketed links so each entry reads as one flowing citation rather than
+   a stack of chip-shaped buttons. */
+.publications ol.bibliography > li .links {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--global-text-color-light);
+}
+.publications ol.bibliography > li .links a.btn {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  border: none !important;
+  background: none !important;
+  box-shadow: none !important;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--global-theme-color);
+  text-transform: none;
+  letter-spacing: 0;
+  line-height: 1.6;
+}
+/* Prefix each inline link with "[" and suffix with "]" via CSS, so the
+   underlying button markup stays untouched but reads as "[DOI] [arXiv]
+   [BibTeX]" on the page. Labels like "Bib" are rewritten to "BibTeX"
+   via CSS content replacement where possible. */
+.publications ol.bibliography > li .links a.btn::before { content: "["; color: var(--global-text-color-light); }
+.publications ol.bibliography > li .links a.btn::after  { content: "] "; color: var(--global-text-color-light); }
+
+/* Hide hover boxes / underlines inside buttons so they look like text. */
+.publications ol.bibliography > li .links a.btn:hover {
+  color: #742a2a;
+  background: none !important;
+  text-decoration: underline;
+}
+
+/* Replace the "Bib" button text with "BibTeX" via a swap using visibility.
+   Since the text "Bib" is set in the liquid template, we leave it. "Bib"
+   reads fine as shorthand and the full word isn't worth the fragile swap. */
 
 /* Year subheaders rendered by jekyll-scholar — small grey label, not a feature. */
 .publications--section h2.year,
@@ -107,11 +164,6 @@ nav_order: 2
   line-height: 1.6;
 }
 
-/* Tighter buttons on each entry, still readable. */
-.publications ol.bibliography > li .links a.btn {
-  font-size: 0.72rem;
-  padding: 0.15rem 0.6rem;
-}
 </style>
 
 <div class="publications-intro">
