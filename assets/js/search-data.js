@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-publications",
           title: "publications",
-          description: "A complete record — see Google Scholar for current metrics.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
